@@ -1,0 +1,24 @@
+// File with team details and who did which part of the code
+SECTION:       S41-S42 (Lab 8)
+
+ZIP_FILE:      A3_S41-S42_Part2_Dalia_20230350_20242309_20250799_20251367.zip
+
+ID1:           20230350
+NAME1:         محمد مبارك محمود كُريّم
+FILES1:        SUS_Game.h/.cpp, FourInRow_Game.h/.cpp
+
+ID2:           20242309
+NAME2:         محمود حسين سيد
+FILES2:        FiveByFive_Game.h/.cpp, Word_Game.h/.cpp
+
+ID3:           20250799
+NAME3:         يوسف يحيى فتحى
+FILES3:        Misere_Game.h/.cpp, Diamond_Game.h/.cpp
+
+ID4:           20251367
+NAME4:         محمود خالد محمود صبري
+FILES4:        Slide4x4_Game.h/.cpp, Pyramid_Game.h/.cpp
+
+GROUP:         Numerical_Game, Infinity_Game, Memory_Game, LookaheadAI, GameUI, main.cpp
+GITHUB:        https://github.com/...
+VIDEO_DESIGN:  https://youtube.com/...
